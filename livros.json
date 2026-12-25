@@ -1,5 +1,27 @@
 [
  {
+  "slug": "climatoterapia-e-saude",
+  "titulo": "CLIMATOTERAPIA E SAÚDE",
+  "subtitulo": "A INFLUÊNCIA DO AMBIENTE FÍSICO NO BEM-ESTAR",
+  "sinopse": "",
+  "autor": "JOSIAS VILLANDI",
+  "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
+  "preco": null,
+  "capa": "https://raw.githubusercontent.com/neon-ventura/geraldo/main/uploads/capa-1798234157945.webp",
+  "galeria": [],
+  "publicado": true,
+  "destaque": false,
+  "ordem": 0,
+  "paginas": null,
+  "ano": null,
+  "isbn": "",
+  "formato": "",
+  "idioma": "pt-BR",
+  "tags": [],
+  "criado": "2026-12-25T21:30:23.059Z",
+  "atualizado": "2026-12-25T21:30:23.059Z"
+ },
+ {
   "slug": "cafeina-energia-ou-emprestimo",
   "titulo": "CAFEÍNA: ENERGIA OU EMPRÉSTIMO?",
   "subtitulo": "A VERDADE NEUROQUÍMICA SOBRE OS ESTIMULANTES",
