@@ -1,5 +1,27 @@
 [
  {
+  "slug": "neuroplasticidade-na-vida-adulta",
+  "titulo": "NEUROPLASTICIDADE NA VIDA ADULTA",
+  "subtitulo": "NUNCA É TARDE PARA RECONFIGURAR A MENTE",
+  "sinopse": "",
+  "autor": "JOSIAS VILLANDI",
+  "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
+  "preco": null,
+  "capa": "https://raw.githubusercontent.com/neon-ventura/geraldo/main/uploads/capa-1798235976850.webp",
+  "galeria": [],
+  "publicado": true,
+  "destaque": false,
+  "ordem": 0,
+  "paginas": null,
+  "ano": null,
+  "isbn": "",
+  "formato": "",
+  "idioma": "pt-BR",
+  "tags": [],
+  "criado": "2026-12-25T22:01:09.341Z",
+  "atualizado": "2026-12-25T22:01:09.341Z"
+ },
+ {
   "slug": "movimento-e-neurogenese",
   "titulo": "MOVIMENTO E NEUROGÊNESE",
   "subtitulo": "COMO O EXERCÍCIO FÍSICO CRIA NOVOS NEURÔNIOS",
