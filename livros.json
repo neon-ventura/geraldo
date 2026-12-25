@@ -1,5 +1,27 @@
 [
  {
+  "slug": "higiene-do-sono-digital",
+  "titulo": "HIGIENE DO SONO DIGITAL",
+  "subtitulo": "COMO A LUZ AZUL SABOTA SUA MELATONINA",
+  "sinopse": "",
+  "autor": "JOSIAS VILLANDI",
+  "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
+  "preco": null,
+  "capa": "https://raw.githubusercontent.com/neon-ventura/geraldo/main/uploads/capa-1798234819466.webp",
+  "galeria": [],
+  "publicado": true,
+  "destaque": false,
+  "ordem": 0,
+  "paginas": null,
+  "ano": null,
+  "isbn": "",
+  "formato": "",
+  "idioma": "pt-BR",
+  "tags": [],
+  "criado": "2026-12-25T21:41:11.982Z",
+  "atualizado": "2026-12-25T21:41:11.982Z"
+ },
+ {
   "slug": "fitoquimicos-e-antioxidantes",
   "titulo": "FITOQUÍMICOS E ANTIOXIDANTES",
   "subtitulo": "A FARMÁCIA NATURAL ESCONDIDA NAS CORES DOS ALIMENTOS",
