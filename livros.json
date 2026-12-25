@@ -1,5 +1,27 @@
 [
  {
+  "slug": "a-arte-do-descanso-semanal",
+  "titulo": "A ARTE DO DESCANSO SEMANAL",
+  "subtitulo": "A PAUSA OBRIGATÓRIA CONTRA O ESGOTAMENTO",
+  "sinopse": "",
+  "autor": "JOSIAS VILLANDI",
+  "colecao": "Saúde Integral e Bem-Estar",
+  "preco": null,
+  "capa": "https://raw.githubusercontent.com/neon-ventura/geraldo/main/uploads/capa-1798230939598.webp",
+  "galeria": [],
+  "publicado": true,
+  "destaque": false,
+  "ordem": 0,
+  "paginas": null,
+  "ano": null,
+  "isbn": "",
+  "formato": "",
+  "idioma": "pt-BR",
+  "tags": [],
+  "criado": "2026-12-25T20:36:34.593Z",
+  "atualizado": "2026-12-25T20:36:34.593Z"
+ },
+ {
   "slug": "a-arquitetura-do-sono-reparador-2",
   "titulo": "A ARQUITETURA DO SONO REPARADOR",
   "subtitulo": "O QUE ACONTECE NO CÉREBRO ENQUANTO VOCÊ DORME",
