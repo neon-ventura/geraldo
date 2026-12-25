@@ -1,5 +1,27 @@
 [
  {
+  "slug": "medicina-do-estilo-de-vida",
+  "titulo": "MEDICINA DO ESTILO DE VIDA",
+  "subtitulo": "O NOVO PARADIGMA DA SAÚDE DO SÉCULO XXI",
+  "sinopse": "",
+  "autor": "JOSIAS VILLANDI",
+  "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
+  "preco": null,
+  "capa": "https://raw.githubusercontent.com/neon-ventura/geraldo/main/uploads/capa-1798231159424.webp",
+  "galeria": [],
+  "publicado": true,
+  "destaque": false,
+  "ordem": 0,
+  "paginas": null,
+  "ano": null,
+  "isbn": "",
+  "formato": "",
+  "idioma": "pt-BR",
+  "tags": [],
+  "criado": "2026-12-25T20:40:04.641Z",
+  "atualizado": "2026-12-25T20:40:04.641Z"
+ },
+ {
   "slug": "a-engenharia-da-saude-preventiva",
   "titulo": "A ENGENHARIA DA SAÚDE PREVENTIVA",
   "subtitulo": "POR QUE PREVENIR CUSTA MENOS QUE REMEDIAR",
