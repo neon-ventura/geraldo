@@ -771,7 +771,7 @@
   "slug": "ergonomia-e-postura-vital",
   "titulo": "ERGONOMIA E POSTURA VITAL",
   "subtitulo": "CUIDANDO DA COLUNA NA ERA DAS TELAS",
-  "sinopse": "",
+  "sinopse": "Quantas horas do seu dia você passa diante de uma tela? Seja trabalhando no computador, estudando, dirigindo ou utilizando o celular, seu corpo está constantemente submetido a posições que podem comprometer a saúde da coluna, provocar tensões musculares e reduzir sua disposição física. O pescoço rígido ao despertar, a dor lombar ao final do expediente, os ombros tensionados e aquela sensação persistente de cansaço podem ser sinais de que sua postura precisa de atenção.\nEm Ergonomia e Postura Vital, Josias Villandi apresenta um guia acessível e prático para compreender a relação entre postura, movimento, ambiente e qualidade de vida. Com uma abordagem voltada à realidade contemporânea, a obra transforma conhecimentos sobre ergonomia e saúde musculoesquelética em orientações aplicáveis ao cotidiano, ajudando o leitor a reconhecer hábitos prejudiciais e desenvolver comportamentos mais saudáveis.\nDescubra como organizar adequadamente seu espaço de trabalho, ajustar a altura da cadeira e do monitor, posicionar os braços, distribuir o peso corporal e utilizar dispositivos eletrônicos sem sobrecarregar desnecessariamente o pescoço e os ombros. Conheça também os impactos do chamado text neck, condição associada à inclinação frequente da cabeça durante o uso de celulares e outros dispositivos digitais.\nO livro aborda a importância das pausas durante o trabalho, dos alongamentos, da alternância de posições e da consciência corporal na prevenção de desconfortos. Apresenta ainda reflexões sobre os cuidados posturais nas diferentes etapas da vida, da infância à maturidade e ao envelhecimento, considerando as necessidades específicas de cada fase.\nMais do que corrigir posições inadequadas, trata-se de compreender que a saúde da coluna depende de escolhas cotidianas, ambientes bem planejados e movimentos conscientes. Você aprenderá a identificar situações que merecem atenção, reconhecer sinais de alerta e compreender quando é importante procurar orientação profissional.\nSua coluna acompanha você durante toda a vida. Cuidar dela não precisa ser complicado: começa com pequenas mudanças, escolhas inteligentes e novos hábitos. Transforme sua relação com o trabalho, a tecnologia e o próprio corpo. Afinal, ergonomia não é luxo: é qualidade de vida, autonomia e saúde para o presente e o futuro.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -785,9 +785,20 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Ergonomia",
+   "postura vital",
+   "saúde da coluna",
+   "home office",
+   "text neck",
+   "dor nas costas",
+   "ajuste de monitor",
+   "pausas posturais",
+   "alongamento",
+   "prevenção"
+  ],
   "criado": "2026-12-25T21:36:19.121Z",
-  "atualizado": "2026-12-25T21:36:19.121Z"
+  "atualizado": "2026-12-26T22:20:58.332Z"
  },
  {
   "slug": "epigenetica-voce-nao-e-seu-dna",
