@@ -318,7 +318,7 @@
   "slug": "o-perigo-das-bebidas-acucaradas",
   "titulo": "O PERIGO DAS BEBIDAS AÇUCARADAS",
   "subtitulo": "O IMPACTO LÍQUIDO NO FÍGADO E NO PÂNCREAS",
-  "sinopse": "",
+  "sinopse": "Você sabe quantas colheres de açúcar há naquele refrigerante gelado que parece tão inofensivo? E no suco de caixinha \"natural\"? E no energético que promete energia? A verdade é que o açúcar líquido entra rápido, quase sem aviso — e cobra um preço alto no fígado e no pâncreas.\n\nEm **O Perigo das Bebidas Açucaradas: O impacto líquido no fígado e no pâncreas**, Josias Villandi revela o que está por trás do consumo cotidiano de refrigerantes, sucos industrializados e energéticos. Com linguagem acessível e exemplos do dia a dia, o autor explica o que são as bebidas açucaradas e por que são tão consumidas, onde está o açúcar escondido, o que acontece no fígado ao consumir açúcar líquido, o impacto no pâncreas e na insulina, e por que essas bebidas contribuem para o ganho de peso sem gerar saciedade.\n\nAo longo de 12 capítulos, você vai entender por que crianças e bebidas açucaradas são um problema de saúde pública, os benefícios e limites dos sucos naturais, alternativas práticas para substituir essas bebidas, como ler rótulos e identificar açúcares escondidos, se adoçantes são solução ou troca de problema, o papel da escola e da família na redução do consumo e, por fim, como construir uma rotina de hidratação inteligente.\n\nCom relatos pessoais, reflexões sinceras e orientações aplicáveis desde o próximo copo, esta obra não é sobre proibição — é sobre consciência. O que parece inofensivo pode ser um convite a complicações que mal imaginamos. A boa notícia é que pequenas escolhas diárias transformam hábitos e protegem sua saúde. Descubra o que você está realmente bebendo e recupere o controle do seu bem-estar.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -332,9 +332,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Bebidas açucaradas e saúde",
+   "açúcar líquido e fígado",
+   "pâncreas e insulina",
+   "hidratação inteligente",
+   "alimentação saudável e prevenção"
+  ],
   "criado": "2026-12-25T22:12:44.610Z",
-  "atualizado": "2026-12-25T22:12:44.610Z"
+  "atualizado": "2026-12-26T16:47:50.756Z"
  },
  {
   "slug": "o-papel-das-leguminosas",
