@@ -509,7 +509,7 @@
   "slug": "neuroplasticidade-na-vida-adulta",
   "titulo": "NEUROPLASTICIDADE NA VIDA ADULTA",
   "subtitulo": "NUNCA É TARDE PARA RECONFIGURAR A MENTE",
-  "sinopse": "",
+  "sinopse": "Você acredita que depois de certa idade o cérebro para de mudar? Esse é um dos maiores mitos da ciência — e este livro foi feito para derrubá-lo.\n\nEm **Neuroplasticidade na Vida Adulta: Nunca é tarde para reconfigurar a mente**, Josias Villandi mostra que o cérebro adulto continua aprendendo, se adaptando e se reinventando em qualquer fase da vida. Com linguagem acolhedora e explicações acessíveis, o autor desfaz a crença de que mudanças só são possíveis na juventude e apresenta a neuroplasticidade como a chave para compreender essa capacidade extraordinária do cérebro de se moldar conforme as experiências que vivemos.\n\nAo longo de 12 capítulos, você vai entender o que é neuroplasticidade e por que ela revolucionou a neurociência, a diferença entre plasticidade sináptica e estrutural, como o aprendizado molda o cérebro, o papel do exercício físico e do sono na consolidação de novas conexões, a influência da alimentação e da meditação na saúde cerebral, como estimular a plasticidade na terceira idade, a plasticidade após lesões e doenças, hábitos que fortalecem o cérebro, como treinar a mente com intenção e por que o cérebro está em constante renovação.\n\nCom histórias reais, relatos pessoais e exemplos do cotidiano — de quem aprendeu a cozinhar aos 40, de quem descobriu a pintura após os 70, de quem reconstruiu a vida após uma lesão —, a obra mostra que nunca é tarde para aprender, desaprender e se reinventar. Cada nova habilidade, cada desafio superado, cada experiência vivida deixa uma marca no cérebro e abre caminhos antes inimagináveis.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -523,9 +523,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Neuroplasticidade",
+   "cérebro adulto",
+   "aprendizado e memória",
+   "saúde cerebral",
+   "bem-estar e qualidade de vida"
+  ],
   "criado": "2026-12-25T22:01:09.341Z",
-  "atualizado": "2026-12-25T22:01:09.341Z"
+  "atualizado": "2026-12-26T16:59:05.239Z"
  },
  {
   "slug": "movimento-e-neurogenese",
