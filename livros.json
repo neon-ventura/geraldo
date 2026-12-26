@@ -116,7 +116,7 @@
   "slug": "construindo-comunidades-saudaveis",
   "titulo": "CONSTRUINDO COMUNIDADES SAUDÁVEIS",
   "subtitulo": "PROJETOS SOCIAIS DE IMPACTO PREVENTIVO",
-  "sinopse": "",
+  "sinopse": "A saúde de uma pessoa não termina na porta do consultório — ela nasce nos vínculos, na escuta e no chão comum onde vivemos. Em Construindo Comunidades Saudáveis, Josias Villandi apresenta um roteiro humano e prático sobre como transformar bairros, escolas e espaços públicos em redes de prevenção e bem-estar coletivo.\n\nCom histórias acessíveis e reflexões de 12 capítulos, a obra percorre a interdependência entre saúde individual e coletiva, as raízes históricas do cuidado mútuo, exemplos de iniciativas comunitárias, parcerias entre escola e saúde, saúde mental, envelhecimento ativo, alimentação, atividade física e sustentabilidade de projetos. Um chamado direto para líderes locais, educadores, voluntários e cidadãos que querem sair do isolamento e construir impacto duradouro.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -130,9 +130,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "comunidades saudáveis",
+   "projetos sociais",
+   "saúde coletiva",
+   "saúde preventiva",
+   "bem-estar comunitário"
+  ],
   "criado": "2026-12-25T22:26:34.612Z",
-  "atualizado": "2026-12-25T22:26:34.612Z"
+  "atualizado": "2026-12-26T14:21:02.893Z"
  },
  {
   "slug": "comunicacao-nao-violenta-no-lar",
