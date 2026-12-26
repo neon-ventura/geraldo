@@ -593,7 +593,7 @@
   "slug": "jejum-e-ritmo-digestivo",
   "titulo": "JEJUM E RITMO DIGESTIVO",
   "subtitulo": "A IMPORTÂNCIA DE DAR DESCANSO AO ESTÔMAGO",
-  "sinopse": "",
+  "sinopse": "Seu estômago trabalha sem parar — e você nunca deu a ele um dia de folga. Em **Jejum e Ritmo Digestivo: A importância de dar descanso ao estômago**, Josias Villandi mostra por que respeitar os ritmos do corpo pode ser o ajuste mais simples e poderoso para a sua saúde.\n\nLonge do radicalismo e das promessas milagrosas, o autor desmistifica o jejum: o que ele é e o que não é, sua história nas tradições religiosas e culturais — do Ramadã ao Yom Kipur à Quaresma — e o que a ciência moderna revela sobre o que acontece no corpo durante o período de abstinência. Com linguagem leve e acessível, você entende como funciona a janela alimentar de forma prática e flexível, a relação entre jejum e sensibilidade à insulina, e por que dar descanso ao sistema digestivo é tão necessário.\n\nO livro também trata de temas essenciais que muitos ignoram: quem não deve jejuar e as contraindicações importantes, como começar com segurança e sem radicalismo, os cuidados com a hidratação, o ritmo digestivo e os horários das refeições, a relação pouco conhecida entre jejum e sono e, por fim, como construir um ritmo alimentar sustentável para a vida inteira.\n\nCom relatos pessoais, histórias reais e uma abordagem equilibrada entre tradição e evidência, esta obra não ensina a se privar — ensina a se escutar. Jejuar não é sacrifício: é autocuidado, clareza e reconexão com o próprio corpo.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -607,9 +607,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Jejum intermitente",
+   "ritmo digestivo",
+   "saúde digestiva",
+   "janela alimentar",
+   "bem-estar e qualidade de vida"
+  ],
   "criado": "2026-12-25T21:46:30.316Z",
-  "atualizado": "2026-12-25T21:46:30.316Z"
+  "atualizado": "2026-12-26T17:06:33.739Z"
  },
  {
   "slug": "inteligencia-emocional-na-pratica",
