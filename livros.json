@@ -32,7 +32,7 @@
   "slug": "educacao-maos-mente-coracao",
   "titulo": "EDUCAÇÃO: MÃOS, MENTE, CORAÇÃO",
   "subtitulo": "O DESENVOLVIMENTO HARMONIOSO DO SER HUMANO",
-  "sinopse": "",
+  "sinopse": "Chega de tratar o aprendizado como simples decoreba de fórmulas e provas. Educação: Mãos, Mente e Coração, de Josias Villandi, propõe uma formação integral que une fazer prático, pensamento crítico e inteligência emocional — da escola à família e ao longo de toda a vida. Com 12 capítulos que percorrem história da educação, trabalho manual, saúde, avaliação humanizada e os desafios das telas, este livro é um convite direto para educadores, pais e leitores que querem formar seres humanos inteiros.\nTRATA DE: educação integral, desenvolvimento humano, inteligência emocional, pensamento crítico, trabalho manual, aprendizagem ativa, educação na família, saúde escolar, avaliação humanizada, formação docente",
   "autor": "JOSIAS VILLANDI",
   "colecao": "EDUCAÇÃO PARA O FUTURO",
   "preco": null,
@@ -46,9 +46,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "desenvolvimento humano",
+   "inteligência emocional",
+   "pensamento crítico",
+   "trabalho manual",
+   "aprendizagem ativa"
+  ],
   "criado": "2026-12-25T22:34:09.602Z",
-  "atualizado": "2026-12-25T22:34:09.602Z"
+  "atualizado": "2026-12-26T14:06:37.265Z"
  },
  {
   "slug": "disciplina-como-liberdade",
