@@ -346,7 +346,7 @@
   "slug": "o-papel-das-leguminosas",
   "titulo": "O PAPEL DAS LEGUMINOSAS",
   "subtitulo": "FEIJÃO, LENTILHA E GRÃO-DE-BICO NA LONGEVIDADE",
-  "sinopse": "",
+  "sinopse": "Existe um alimento simples, barato e presente na mesa de quase todo brasileiro que está entre os mais estudados do mundo pela ciência da longevidade. E ele não é caro, nem exótico: é o feijão — junto com a lentilha, o grão-de-bico, a ervilha e a soja.\n\nEm **O Papel das Leguminosas: Feijão, lentilha e grão-de-bico na longevidade**, Josias Villandi revela por que essas pequenas joias da natureza são verdadeiros tesouros nutricionais e culturais. Com linguagem acolhedora e histórias que resgatam memórias de cozinha e família, o autor mostra o que são as leguminosas, seu panorama — feijão, lentilha, grão-de-bico, ervilha e soja —, por que são fonte de proteína vegetal acessível e nutritiva, como as fibras atuam na saciedade, e qual é o papel delas no controle glicêmico e na saúde cardiovascular.\n\nO livro também desmonta o mito do feijão que \"faz mal\" com base no que a ciência realmente diz, ensina como reduzir o desconforto digestivo das leguminosas, como prepará-las e temperá-las de forma saborosa, como incluí-las na alimentação infantil e, por fim, o que os estudos mostram sobre leguminosas e longevidade — culminando em um cardápio semanal prático.\n\nCom relatos pessoais, receitas e reflexões sobre cultura e ancestralidade, esta obra mostra que comer bem pode ser simples, acessível e delicioso. As leguminosas conectam saúde, história e afeto — e podem ser a chave para uma vida mais longa e saudável. Um convite para redescobrir o poder do feijão, da lentilha e do grão-de-bico na sua mesa.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -360,9 +360,16 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Leguminosas e longevidade",
+   "feijão",
+   "lentilha e grão-de-bico",
+   "proteína vegetal",
+   "alimentação saudável",
+   "saúde e qualidade de vida"
+  ],
   "criado": "2026-12-25T22:11:21.619Z",
-  "atualizado": "2026-12-25T22:11:21.619Z"
+  "atualizado": "2026-12-26T16:49:59.493Z"
  },
  {
   "slug": "o-futuro-da-saude-e-educativo",
