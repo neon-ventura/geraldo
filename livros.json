@@ -677,7 +677,7 @@
   "slug": "higiene-do-sono-digital",
   "titulo": "HIGIENE DO SONO DIGITAL",
   "subtitulo": "COMO A LUZ AZUL SABOTA SUA MELATONINA",
-  "sinopse": "",
+  "sinopse": "Você já se pegou rolando o feed do celular na cama, prometendo \"só mais cinco minutos\", e quando percebeu já era meia-noite — e o sono simplesmente não veio? Não é falta de força de vontade. É ciência. E este livro vai te mostrar exatamente o que está acontecendo com o seu cérebro.\n\nEm **Higiene do Sono Digital**, Josias Villandi desvenda como a luz azul que emana das telas — smartphones, tablets, computadores e lâmpadas LED — sabota silenciosamente a produção de melatonina, o hormônio que comanda o seu descanso. De forma acessível e envolvente, você vai entender por que aquele brilho aparentemente inofensivo engana o seu relógio biológico, fazendo o corpo acreditar que ainda é dia quando a noite já caiu.\n\nAo longo de 12 capítulos práticos, o autor conduz o leitor por uma jornada de conscientização e transformação: o papel da melatonina, o que a ciência realmente mostra sobre telas antes de dormir, os efeitos do celular na cama, como ajustar brilho e modos noturnos, o que fazer na hora que antecede o sono sem telas, rotinas digitais para adultos, regras práticas para crianças e famílias, o quarto como santuário do sono, o poder de despertar sem celular, como não desregular o sono nos fins de semana e, por fim, um protocolo completo de higiene digital do sono.\n\nCom linguagem leve, reflexões sinceras e dicas aplicáveis desde a primeira noite, esta obra não é apenas um guia — é um convite para resgatar noites profundas, dias mais produtivos e uma relação mais saudável com a tecnologia. Pequenas mudanças, grandes milagres. O descanso que o seu corpo merece está ao alcance das suas mãos.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -691,9 +691,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Higiene do sono digital",
+   "luz azul e melatonina",
+   "qualidade do sono",
+   "rotina noturna sem telas",
+   "bem-estar e qualidade de vida"
+  ],
   "criado": "2026-12-25T21:41:11.982Z",
-  "atualizado": "2026-12-25T21:41:11.982Z"
+  "atualizado": "2026-12-26T17:11:35.921Z"
  },
  {
   "slug": "fitoquimicos-e-antioxidantes",
