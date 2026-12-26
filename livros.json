@@ -453,7 +453,7 @@
   "slug": "o-cerebro-hiperestimulado",
   "titulo": "O CÉREBRO HIPERESTIMULADO",
   "subtitulo": "DOPAMINA BARATA, TELAS E DÉFICIT DE ATENÇÃO",
-  "sinopse": "",
+  "sinopse": "Você pega o celular \"só por um minuto\" e, quando percebe, já passou uma hora. A concentração some, o tédio virou inimigo e o prazer parece sempre estar na próxima rolagem. Não é falta de caráter: é química. E este livro explica exatamente o que está acontecendo com o seu cérebro.\n\nEm **O Cérebro Hiperestimulado: Dopamina barata, telas e déficit de atenção**, Josias Villandi desvenda como o mundo moderno — notificações, redes sociais, vídeos curtos e recompensas instantâneas — sequestra o sistema de dopamina e nos mantém presos em um ciclo de gratificação rápida que esgota a atenção e aprofunda o vazio.\n\nCom linguagem acessível e exemplos do cotidiano, o autor explica o que é a dopamina e como ela funciona, a busca por recompensa rápida no mundo moderno, o papel das telas e das redes sociais na \"dopamina barata\", o que acontece no cérebro com estímulos constantes, a relação entre déficit de atenção e ambiente digital, como o cérebro se adapta ao excesso de estímulo e quais são os sinais de hiperestimulação.\n\nNa parte prática, o livro ensina como reduzir o estímulo e recuperar o foco, o que é o jejum de dopamina e como fazê-lo, por que o tédio pode ser uma poderosa ferramenta de saúde mental, como cultivar prazeres lentos e recompensas sustentáveis e, por fim, como construir um cérebro mais calmo em um mundo barulhento.\n\nCom relatos pessoais, reflexões sinceras e orientações aplicáveis, esta obra não culpa o leitor — ela o equipa. É um convite para retomar o controle, desacelerar e redescobrir a satisfação que não se esgota em cinco segundos. Seu foco, sua atenção e sua paz interior podem voltar. O primeiro passo é entender o que está roubando eles.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -467,9 +467,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Dopamina e vício em telas",
+   "déficit de atenção",
+   "hiperestimulação digital",
+   "jejum de dopamina",
+   "foco e saúde mental"
+  ],
   "criado": "2026-12-25T22:04:56.980Z",
-  "atualizado": "2026-12-25T22:04:56.980Z"
+  "atualizado": "2026-12-26T16:56:03.392Z"
  },
  {
   "slug": "nutricao-de-alta-performance",
