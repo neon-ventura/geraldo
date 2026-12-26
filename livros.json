@@ -738,7 +738,7 @@
   "slug": "fibras-a-vassoura-metabolica",
   "titulo": "FIBRAS A VASSOURA METABÓLICA",
   "subtitulo": "O NUTRIENTE ESQUECIDO QUE PROTEGE O CORAÇÃO",
-  "sinopse": "",
+  "sinopse": "O nutriente mais subestimado da sua cozinha pode ser o escudo que faltava para o seu coração, o seu intestino e o seu apetite. Fibras: A Vassoura Metabólica revela, em linguagem direta e acolhedora, como fibras solúveis e insolúveis reduzem o colesterol LDL, seguram picos glicêmicos, nutrem a microbiota e prolongam a saciedade sem dietas punitivas. Inclui estratégias para aumentar o consumo sem desconforto, leitura crítica de rótulos integrais e um plano prático para toda a família.\nDO QUE TRATA ESSE LIVRO? Esse livro trata de:\n Fibras alimentares, colesterol LDL, saúde cardiovascular, controle glicêmico, microbiota intestinal, saciedade, intestino preso, alimentos integrais, emagrecimento, nutrição familiar",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -752,9 +752,20 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Fibras alimentares",
+   "colesterol LDL",
+   "saúde cardiovascular",
+   "controle glicêmico",
+   "microbiota intestinal",
+   "saciedade",
+   "intestino preso",
+   "alimentos integrais",
+   "emagrecimento",
+   "nutrição familiar"
+  ],
   "criado": "2026-12-25T21:38:33.487Z",
-  "atualizado": "2026-12-25T21:38:33.487Z"
+  "atualizado": "2026-12-26T17:15:07.809Z"
  },
  {
   "slug": "ergonomia-e-postura-vital",
