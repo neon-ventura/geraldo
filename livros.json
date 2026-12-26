@@ -403,7 +403,7 @@
   "slug": "o-codigo-da-longevidade",
   "titulo": "O CÓDIGO DA LONGEVIDADE",
   "subtitulo": "COMO VIVER 10 ANOS A MAIS COM LUCIDEZ E VIGOR",
-  "sinopse": "",
+  "sinopse": "E se a idade no seu RG não fosse o seu destino? E se fosse possível viver dez anos a mais — com lucidez, autonomia e vigor — começando hoje, independentemente de quantos anos você tem?\n\nEm **O Código da Longevidade: Como viver 10 anos a mais com lucidez e vigor**, Josias Villandi desvenda os segredos de uma vida longa e saudável, mostrando que a idade cronológica não define a idade biológica. Com linguagem acolhedora e explicações acessíveis, o autor revela por que a biologia responde ao estilo de vida, quais marcadores revelam a verdadeira idade do corpo, o que os centenários saudáveis fazem diferente e o que a ciência já consegue explicar.\n\nAo longo de 12 capítulos, você vai entender a cadeia invisível entre sono, hormônios e reparo celular, por que nunca é tarde — a janela de oportunidade permanece aberta depois dos 60 —, o que significa viver com autonomia e sentido, os cinco hábitos que sustentam a longevidade em qualquer cultura, o papel da mente na arquitetura do envelhecimento saudável, os exames que antecipam riscos, a rotina matinal dos que envelhecem bem e os mitos populares sobre longevidade que ainda enganam milhões.\n\nCom histórias reais, relatos pessoais e orientações práticas, esta obra não é sobre contar anos — é sobre vivê-los com qualidade. O capítulo final propõe a construção de um plano pessoal de longevidade, um compromisso com o amanhã que começa agora. Pequenas escolhas diárias constroem um futuro mais vibrante. O código está em suas mãos.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -417,9 +417,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Longevidade saudável",
+   "idade biológica",
+   "envelhecimento ativo",
+   "hábitos e qualidade de vida",
+   "bem-estar e vitalidade"
+  ],
   "criado": "2026-12-25T22:07:58.595Z",
-  "atualizado": "2026-12-25T22:07:58.595Z"
+  "atualizado": "2026-12-26T16:53:41.570Z"
  },
  {
   "slug": "o-cerebro-sob-estresse-cronico",
