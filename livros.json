@@ -178,7 +178,7 @@
   "slug": "sobriedade-a-mesa",
   "titulo": "SOBRIEDADE À MESA",
   "subtitulo": "POR QUE COMER MENOS FAZ VOCÊ VIVER MUITO MAIS",
-  "sinopse": "",
+  "sinopse": "E se a chave para viver mais — e melhor — não estivesse em dietas radicais, mas em comer menos, com mais consciência e prazer? Em **Sobriedade à Mesa: Por que comer menos faz você viver muito mais**, Josias Villandi propõe uma revolução silenciosa no seu prato: trocar o excesso pela moderação, a compulsão pela presença, a culpa pelo prazer.\n\nCom linguagem acolhedora e reflexões profundas, o autor explica o que significa sobriedade à mesa e por que ela importa, desmonta o culto ao excesso alimentar e suas consequências, apresenta o que a ciência já sabe sobre restrição calórica e longevidade, e diferencia comer menos de passar fome. Ao longo de 12 capítulos, você vai aprender a reconhecer a saciedade real, a ajustar porções e pratos com pequenas mudanças de grande impacto, a comer devagar e perceber o efeito na saciedade, a entender o papel do ambiente no excesso alimentar e a aplicar a sobriedade à mesa na infância.\n\nNa parte prática, o livro mostra que é possível comer bem com moderação, oferece estratégias para desacelerar à mesa e conduz o leitor a uma relação mais serena com a comida. Com histórias pessoais, exemplos do cotidiano e orientações aplicáveis desde a próxima refeição, esta obra não impõe regras rígidas — ela convida a celebrar a beleza de escolher com intenção.\n\nComer menos não é privação: é liberdade, saúde e longevidade. Um convite para redescobrir o prazer de cada garfada e transformar a mesa em um espaço de amor-próprio.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -192,9 +192,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "sobriedade à mesa",
+   "restrição calórica e longevidade",
+   "alimentação consciente",
+   "saciedade e moderação",
+   "relação saudável com a comida"
+  ],
   "criado": "2026-12-25T22:22:53.027Z",
-  "atualizado": "2026-12-25T22:22:53.027Z"
+  "atualizado": "2026-12-26T14:28:35.482Z"
  },
  {
   "slug": "seguranca-alimentar-domestica",
