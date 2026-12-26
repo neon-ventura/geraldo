@@ -206,7 +206,7 @@
   "slug": "seguranca-alimentar-domestica",
   "titulo": "SEGURANÇA ALIMENTAR DOMÉSTICA",
   "subtitulo": "HIGIENIZAÇÃO, CONSERVAÇÃO E PREPARO CORRETO",
-  "sinopse": "",
+  "sinopse": "Você sabia que a maioria das intoxicações alimentares não acontece em restaurantes — acontece dentro de casa? E que um simples descuido na geladeira, na tábua de corte ou na lavagem das mãos pode transformar um almoço em família em uma visita indesejada ao hospital?\n\nEm **Segurança Alimentar Doméstica: Higienização, conservação e preparo correto**, Josias Villandi mostra que cuidar da alimentação começa muito antes do fogão. Com linguagem acolhedora e exemplos do cotidiano, o autor explica por que a segurança alimentar começa em casa, como higienizar mãos, utensílios e superfícies, como lavar frutas, verduras e legumes corretamente, e como organizar a geladeira com temperatura e armazenamento adequados.\n\nAo longo de 12 capítulos, você vai aprender a avaliar validade, aspecto e odor dos alimentos, a evitar a contaminação cruzada, a conservar carnes, peixes e ovos, a congelar e descongelar com segurança, a lidar com sobras e reaproveitamento, a cuidar da qualidade da água em casa, a reconhecer os sinais de intoxicação alimentar e os primeiros cuidados — e, por fim, a transformar sua cozinha em um espaço seguro e saudável.\n\nCom dados da Organização Mundial da Saúde, histórias reais e orientações aplicáveis desde a próxima refeição, esta obra não é um manual frio de regras — é um convite para cuidar de quem você ama. A segurança alimentar é um compromisso coletivo, um ato de amor que se expressa em cada detalhe. Pequenos gestos protegem sua família e garantem que cada refeição seja, de fato, um momento de saúde, alegria e confiança.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -220,9 +220,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "segurança alimentar doméstica",
+   "higienização e conservação de alimentos",
+   "contaminação cruzada",
+   "armazenamento na geladeira",
+   "prevenção de intoxicação alimentar"
+  ],
   "criado": "2026-12-25T22:21:21.002Z",
-  "atualizado": "2026-12-25T22:21:21.002Z"
+  "atualizado": "2026-12-26T16:34:44.443Z"
  },
  {
   "slug": "sedentarismo-o-novo-tabagismo",
