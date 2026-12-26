@@ -284,7 +284,7 @@
   "slug": "pedagogia-do-trabalho-manual",
   "titulo": "PEDAGOGIA DO TRABALHO MANUAL",
   "subtitulo": "POR QUE USAR AS MÃOS DESENVOLVE O INTELECTO",
-  "sinopse": "",
+  "sinopse": "E se o caminho para um intelecto mais afiado, uma mente mais calma e um aprendizado mais profundo estivesse literalmente nas suas mãos? Em **Pedagogia do Trabalho Manual: Por que usar as mãos desenvolve o intelecto**, Josias Villandi revela a ciência e a prática por trás de uma verdade transformadora: fazer com as mãos é uma das formas mais poderosas de aprender e de se desenvolver.\n\nCom linguagem acolhedora e exemplos do cotidiano, o autor explora a relação entre mãos e cérebro, o que a ciência diz sobre o trabalho manual e a cognição, e por que ele é essencial na infância. Ao longo de 12 capítulos, você vai descobrir como cozinhar e jardinar podem se tornar verdadeiras práticas pedagógicas, como construir, consertar e criar com as mãos estimulam a concentração e a autoestima, e qual é o papel do trabalho manual na terceira idade.\n\nNa parte prática, o livro ensina como introduzir o trabalho manual na rotina familiar e na escola, mostrando que atividades simples — amarrar um cadarço, modelar argila, preparar uma receita, cuidar de uma planta — ativam áreas do cérebro ligadas à memória, ao planejamento e à resolução de problemas. Com histórias reais, relatos pessoais e orientações aplicáveis, a obra convida pais, educadores e leitores de todas as idades a redescobrir o prazer de criar.\n\nEm um mundo dominado por telas, usar as mãos é um ato de resistência e um caminho para a atenção plena. Mãos que educam, mentes que florescem. Um convite para tirar as mãos do bolso e transformar o fazer em aprendizado.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -298,9 +298,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Pedagogia do trabalho manual",
+   "mãos e cérebro",
+   "aprendizado prático",
+   "educação e cognição",
+   "desenvolvimento infantil e bem-estar"
+  ],
   "criado": "2026-12-25T22:16:25.317Z",
-  "atualizado": "2026-12-25T22:16:25.317Z"
+  "atualizado": "2026-12-26T16:42:31.852Z"
  },
  {
   "slug": "o-poder-das-pequenas-vitorias",
