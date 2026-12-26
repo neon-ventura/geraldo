@@ -804,7 +804,7 @@
   "slug": "epigenetica-voce-nao-e-seu-dna",
   "titulo": "EPIGENÉTICA: VOCÊ NÃO É SEU DNA",
   "subtitulo": "COMO O ESTILO DE VIDA REPROGRAMA SEUS GENES",
-  "sinopse": "",
+  "sinopse": "Por muito tempo, fomos condicionados a enxergar o código genético como uma sentença definitiva: se há histórico de doenças na família, restaria apenas esperar o inevitável. Epigenética: Você Não é Seu DNA, de Josias Villandi, desmonta esse fatalismo com clareza, rigor e uma prosa envolvente, revelando que o DNA é apenas a partitura — e não o maestro que decide quais notas serão tocadas.\n\nEm linguagem acessível, sem sacrificar a profundidade científica, este livro digital mostra como escolhas cotidianas atuam como interruptores biológicos sobre a expressão gênica. Alimentação, estresse crônico, qualidade do sono, movimento físico, exposição ambiental e ritmo de vida conversam constantemente com o organismo, ligando ou silenciando mecanismos que moldam energia, longevidade, imunidade e bem-estar.\n\nEstruturada em 12 capítulos, a obra traça uma fronteira nítida entre herança e destino. Você vai entender como funciona a regulação epigenética na prática, por que pessoas com bagagens semelhantes trilham curvas de saúde tão distintas e de que maneira marcas geracionais podem ecoar no presente — sem que isso signifique condenação perpétua. Mais do que um panorama teórico, o texto funciona como um mapa de lucidez para quem deseja sair do piloto automático e parar de terceirizar a própria vitalidade.\n\nAo longo da leitura, o leitor encontra um caminho aplicável para reprogramar rotinas, reduzir atritos invisíveis do dia a dia e construir consistência onde antes havia improviso. É um convite direto para assumir o volante da própria saúde com método, senso crítico e responsabilidade diária.\n\nSe você busca compreender a ciência por trás da adaptação humana e transformar informação em atitude concreta, Epigenética: Você Não é Seu DNA entrega o repertório essencial para reescrever a relação entre o que você herdou e o que você constrói agora. Garanta seu exemplar digital e comece hoje a mudar o tom da sua própria biologia.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -818,9 +818,20 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "epigenética",
+   "expressão gênica",
+   "estilo de vida e saúde",
+   "nutrição epigenética",
+   "estresse crônico",
+   "longevidade celular",
+   "sono e reparo",
+   "determinismo genético",
+   "reprogramação de hábitos",
+   "saúde preventiva"
+  ],
   "criado": "2026-12-25T21:35:12.899Z",
-  "atualizado": "2026-12-25T21:35:12.899Z"
+  "atualizado": "2026-12-26T22:23:37.243Z"
  },
  {
   "slug": "envelhecer-sem-adoecer",
