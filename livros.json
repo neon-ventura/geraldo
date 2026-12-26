@@ -375,7 +375,7 @@
   "slug": "o-futuro-da-saude-e-educativo",
   "titulo": "O FUTURO DA SAÚDE É EDUCATIVO",
   "subtitulo": "ENSINAR A VIVER BEM É A MELHOR MEDICINA",
-  "sinopse": "",
+  "sinopse": "E se a maior ferramenta de saúde não estivesse nos consultórios, farmácias ou exames — mas na educação? Em **O Futuro da Saúde é Educativo: Ensinar a viver bem é a maior medicina**, Josias Villandi propõe uma mudança de paradigma: cuidar da saúde começa por ensinar as pessoas a viver bem.\n\nCom linguagem acolhedora e reflexões profundas, o autor mostra por que a educação é a maior medicina, o que significa ensinar a viver bem — em corpo, mente, relações e espiritualidade — e como isso se aplica na família, na escola, na comunidade, nos profissionais de saúde, na mídia, nas políticas públicas e na tecnologia. Ao longo de 12 capítulos, o livro percorre a educação em saúde ao longo da vida, a formação de educadores e o futuro em que ensinar a viver bem se torna a principal ferramenta de saúde coletiva.\n\nCom histórias reais de transformação — pessoas que mudaram hábitos, comunidades que reduziram doenças crônicas, famílias que se tornaram agentes de mudança —, a obra mostra que informação acessível e diálogo genuíno têm o poder de prevenir doenças, reduzir desigualdades e fortalecer laços sociais. A educação em saúde empodera, dá autonomia e transforma pacientes em protagonistas da própria história.\n\nNão é apenas sobre viver mais — é sobre viver bem. E isso se aprende, se ensina e se compartilha. Um convite para se tornar um defensor da educação em saúde e um catalisador de mudanças na sua comunidade. Porque o futuro da saúde é, antes de tudo, educativo.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -389,9 +389,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Educação em saúde",
+   "prevenção e qualidade de vida",
+   "saúde coletiva",
+   "viver bem e bem-estar",
+   "educação e transformação social"
+  ],
   "criado": "2026-12-25T22:09:31.928Z",
-  "atualizado": "2026-12-25T22:09:31.928Z"
+  "atualizado": "2026-12-26T16:51:26.416Z"
  },
  {
   "slug": "o-codigo-da-longevidade",
