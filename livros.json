@@ -649,7 +649,7 @@
   "slug": "horterapia-e-educacao-ambiental",
   "titulo": "HORTERAPIA E EDUCAÇÃO AMBIENTAL",
   "subtitulo": "CULTIVANDO A TERRA PARA CURAR A MENTE",
-  "sinopse": "",
+  "sinopse": "E se o remédio para a sua ansiedade estivesse literalmente debaixo dos seus pés? Em **Hortoterapia e Educação Ambiental**, Josias Villandi revela o poder transformador de colocar as mãos na terra — e mostra que cuidar de uma planta pode ser o caminho mais simples e profundo para curar a mente.\n\nEsta obra conduz o leitor por uma jornada que une ciência, história e prática: o que é a hortoterapia e por que ela funciona, a trajetória milenar do cultivo como prática terapêutica — dos jardins de templos no Egito e na Grécia antiga aos estudos neurocientíficos atuais —, os efeitos do contato com a natureza sobre o bem-estar mental, a redução do cortisol e a liberação de serotonina e dopamina, e como o ato de plantar induz um estado de atenção plena e meditação ativa.\n\nNa parte prática, o livro ensina por onde começar uma horta doméstica, como cultivar em espaços pequenos, o valor das hortas comunitárias para a saúde social, e a aplicação da hortoterapia na infância e na terceira idade. Há ainda capítulos dedicados à saúde mental, à educação ambiental na prática, ao ciclo da terra e ao ciclo da vida, e a uma vida mais saudável a partir de uma horta.\n\nCom linguagem acolhedora, relatos pessoais e histórias reais de transformação — pessoas que encontraram consolo, autoestima e propósito ao cuidar de plantas —, o autor convida o leitor a redescobrir a conexão com a natureza como ferramenta de cura, autocuidado e mudança social. Seja em uma varanda, um quintal ou uma pequena comunidade, plantar é sempre um convite a florescer. Pequenos gestos, grandes milagres.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -663,9 +663,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Hortoterapia",
+   "educação ambiental",
+   "saúde mental e natureza",
+   "horta doméstica e comunitária",
+   "bem-estar e qualidade de vida"
+  ],
   "criado": "2026-12-25T21:42:53.049Z",
-  "atualizado": "2026-12-25T21:42:53.049Z"
+  "atualizado": "2026-12-26T17:09:48.977Z"
  },
  {
   "slug": "higiene-do-sono-digital",
