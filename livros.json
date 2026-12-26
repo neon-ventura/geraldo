@@ -537,7 +537,7 @@
   "slug": "movimento-e-neurogenese",
   "titulo": "MOVIMENTO E NEUROGÊNESE",
   "subtitulo": "COMO O EXERCÍCIO FÍSICO CRIA NOVOS NEURÔNIOS",
-  "sinopse": "",
+  "sinopse": "E se o exercício físico fosse muito mais do que estética e condicionamento — e literalmente capaz de criar novos neurônios no seu cérebro? Em **Movimento e Neurogênese: Como o exercício físico cria novos neurônios**, Josias Villandi revela a ciência que está revolucionando a neurociência e mudando para sempre a forma como enxergamos o corpo e a mente.\n\nDurante décadas, acreditou-se que o cérebro adulto não podia gerar novas células nervosas. Este livro mostra que essa visão caiu por terra: a neurogênese acontece, sim, especialmente no hipocampo — a região ligada à memória e ao aprendizado — e o movimento é um dos seus maiores estimuladores. Com linguagem acessível, o autor explica como o exercício aumenta o fluxo sanguíneo cerebral, libera neurotransmissores como a serotonina e ativa o BDNF, o \"fertilizante do cérebro\", promovendo renovação celular, clareza mental e bem-estar emocional.\n\nAo longo de 12 capítulos, você vai entender o que é neurogênese e por que ela revolucionou a neurociência, a diferença entre exercício aeróbico e exercício de força, a relação do movimento com memória, humor e proteção contra demências, a janela de oportunidade da infância, o exercício na terceira idade e a neuroproteção, quanto exercício é necessário para o cérebro, como o movimento potencializa o aprendizado e por que um cérebro mais jovem começa nos pés.\n\nCom histórias reais, relatos pessoais e orientações práticas, esta obra convida o leitor a transformar o movimento em hábito e o hábito em renovação. Não importa a idade: cada passo, cada treino, cada caminhada é um convite a um cérebro mais saudável, ativo e jovem.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -551,9 +551,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Neurogênese e exercício físico",
+   "BDNF e saúde cerebral",
+   "memória e aprendizado",
+   "prevenção de demências",
+   "bem-estar e qualidade de vida"
+  ],
   "criado": "2026-12-25T21:54:35.741Z",
-  "atualizado": "2026-12-25T21:54:35.741Z"
+  "atualizado": "2026-12-26T17:00:45.539Z"
  },
  {
   "slug": "luz-solar-o-hormonio-esquecido",
