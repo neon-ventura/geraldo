@@ -565,7 +565,7 @@
   "slug": "luz-solar-o-hormonio-esquecido",
   "titulo": "LUZ SOLAR: O HORMÔNIO ESQUECIDO",
   "subtitulo": "VITAMINA D, IMUNIDADE E REGULAÇÃO DO HUMOR",
-  "sinopse": "",
+  "sinopse": "Existe um nutriente essencial que você não encontra em prateleira nenhuma, não paga por ele e, ainda assim, quase todo mundo está em falta. Ele vem do sol — e o seu corpo sabe exatamente o que fazer com ele.\n\nEm **Luz Solar: O Hormônio Esquecido — Vitamina D, imunidade e regulação do humor**, Josias Villandi resgata um dos pilares mais negligenciados da saúde moderna: a luz solar como nutriente vital. Com linguagem acolhedora e explicações acessíveis, o autor mostra por que a vitamina D é chamada de hormônio, como a pele a sintetiza a partir do sol e por que essa substância regula muito mais do que ossos — ela atua na imunidade, no humor, no sono e no equilíbrio do corpo inteiro.\n\nAo longo de 12 capítulos, o leitor descobre a importância da vitamina D para a imunidade e para a saúde óssea, a relação entre luz solar, serotonina e depressão sazonal, o tempo de exposição seguro para cada tipo de pele, como equilibrar protetor solar e síntese de vitamina D, os sinais de deficiência, quando a suplementação é necessária e como fazer, além dos cuidados com crianças e idosos e de uma rotina saudável de exposição solar.\n\nCom relatos pessoais, reflexões sinceras e orientações práticas, esta obra convida você a repensar sua relação com o sol — sem radicalismo, com segurança e consciência. Não é apenas sobre tomar sol: é sobre reconectar-se a um recurso natural, gratuito e poderoso que sempre esteve ao seu alcance. O hormônio esquecido está esperando por você a cada amanhecer.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -579,9 +579,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Vitamina D e luz solar",
+   "imunidade e saúde",
+   "regulação do humor",
+   "exposição solar segura",
+   "bem-estar e qualidade de vida"
+  ],
   "criado": "2026-12-25T21:48:07.913Z",
-  "atualizado": "2026-12-25T21:48:07.913Z"
+  "atualizado": "2026-12-26T17:02:19.615Z"
  },
  {
   "slug": "jejum-e-ritmo-digestivo",
