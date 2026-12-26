@@ -705,7 +705,7 @@
   "slug": "fitoquimicos-e-antioxidantes",
   "titulo": "FITOQUÍMICOS E ANTIOXIDANTES",
   "subtitulo": "A FARMÁCIA NATURAL ESCONDIDA NAS CORES DOS ALIMENTOS",
-  "sinopse": "",
+  "sinopse": "A defesa celular que o seu corpo precisa não vem apenas em frascos: ela está espalhada pelo arco-íris do prato. Fitoquímicos e Antioxidantes decodifica licopeno, betacaroteno, antocianinas, clorofila e polifenóis sem química indigesta, mostrando como equilibrar radicais livres, preservar compostos no cozimento, usar especiarias como concentrados naturais e montar refeições protetoras na rotina corrida — além de saber quando a cápsula não substitui o alimento de verdade.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -719,9 +719,20 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "fitoquímicos",
+   "antioxidantes",
+   "radicais livres",
+   "estresse oxidativo",
+   "polifenóis",
+   "carotenoides",
+   "antocianinas",
+   "licopeno",
+   "envelhecimento celular",
+   "alimentação colorida"
+  ],
   "criado": "2026-12-25T21:39:50.629Z",
-  "atualizado": "2026-12-25T21:39:50.629Z"
+  "atualizado": "2026-12-26T17:13:32.608Z"
  },
  {
   "slug": "fibras-a-vassoura-metabolica",
