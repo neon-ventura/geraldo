@@ -88,7 +88,7 @@
   "slug": "dependencias-modernas-invisiveis",
   "titulo": "DEPENDÊNCIAS MODERNAS INVISÍVEIS",
   "subtitulo": "AÇUCAR, JOGOS , REDES SOCIAIS E CONSUMO",
-  "sinopse": "",
+  "sinopse": "Nem toda dependência vem acompanhada de um rótulo óbvio. Muitas vezes, ela se disfarça de recompensa cotidiana, pausa merecida ou hábito normalizado — até sequestrar o foco, o sono e a liberdade emocional. Em Dependências Modernas Invisíveis, Josias Villandi investiga os mecanismos silenciosos que alimentam compulsões contemporâneas ligadas ao açúcar, aos jogos eletrônicos, às redes sociais e ao consumo impulsivo.\n\nAo longo de 12 capítulos, o livro explica como o ciclo de dopamina e tolerância se instala, como reconhecer sinais de alerta no próprio comportamento, o impacto na infância e na saúde mental e caminhos realistas para recuperar a autonomia — com metas graduais, organização de ambiente, minimalismo e busca de apoio profissional quando necessário.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -102,9 +102,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "dependências modernas",
+   "vícios comportamentais",
+   "dopamina e recompensa",
+   "consumo compulsivo",
+   "vício em redes sociais"
+  ],
   "criado": "2026-12-25T22:28:21.198Z",
-  "atualizado": "2026-12-25T22:28:21.198Z"
+  "atualizado": "2026-12-26T14:14:46.190Z"
  },
  {
   "slug": "construindo-comunidades-saudaveis",
