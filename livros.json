@@ -481,7 +481,7 @@
   "slug": "nutricao-de-alta-performance",
   "titulo": "NUTRIÇÃO DE ALTA PERFORMANCE",
   "subtitulo": "O COMBUSTÍVEL IDEAL PARA O FOCO INTELECTUAL",
-  "sinopse": "",
+  "sinopse": "Você sente a mente travando no meio da tarde? A concentração desaparece depois do almoço? Aquele lanche rápido parece uma solução — até o cérebro apagar? A verdade é que o problema não está na sua força de vontade: está no combustível que você coloca no prato.\n\nEm **Nutrição para Alta Performance: O combustível ideal para o foco intelectual**, Josias Villandi mostra como a alimentação influencia diretamente a clareza mental, a concentração e a produtividade. Com linguagem acessível e exemplos do cotidiano, o autor explica o que é alta performance cognitiva, por que a glicose cerebral precisa ser estável, como proteínas e aminoácidos atuam na produção de neurotransmissores, o papel das gorduras boas — como o ômega-3 — na saúde do cérebro, e por que a hidratação é essencial para o desempenho mental.\n\nAo longo de 12 capítulos práticos, você vai descobrir se a cafeína é aliada ou muleta, quais vitaminas e minerais são essenciais para o foco, o que comer antes e durante o trabalho intelectual, lanches que sustentam a concentração, como manter uma alimentação produtiva no home office, os erros alimentares que sabotam o rendimento e, por fim, um dia completo de alimentação para quem precisa de foco.\n\nCom relatos pessoais, reflexões sinceras e orientações aplicáveis desde a próxima refeição, esta obra não é uma dieta restritiva — é um guia para transformar a comida em aliada da mente. Pequenas escolhas no prato podem gerar grandes mudanças na concentração, no humor e na produtividade. O combustível ideal para o seu cérebro está ao alcance do seu garfo.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -495,9 +495,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Nutrição e performance cognitiva",
+   "foco intelectual",
+   "alimentação e produtividade",
+   "saúde cerebral",
+   "bem-estar e qualidade de vida"
+  ],
   "criado": "2026-12-25T22:03:22.426Z",
-  "atualizado": "2026-12-25T22:03:22.426Z"
+  "atualizado": "2026-12-26T16:57:17.452Z"
  },
  {
   "slug": "neuroplasticidade-na-vida-adulta",
