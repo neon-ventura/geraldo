@@ -290,7 +290,7 @@
   "slug": "o-poder-das-pequenas-vitorias",
   "titulo": "O PODER DAS PEQUENAS VITÓRIAS",
   "subtitulo": "A MATEMÁTICA DOS HÁBITOS ATÔMICOS NA SAÚDE",
-  "sinopse": "",
+  "sinopse": "Você já tentou mudar tudo de uma vez — dieta radical, treino pesado, rotina perfeita — e desistiu na terceira semana? A falha não foi sua: foi do método. A mudança que dura não nasce de grandes revoluções, mas de pequenos passos repetidos todos os dias.\n\nEm **O Poder das Pequenas Vitórias: A matemática dos hábitos atômicos na saúde**, Josias Villandi revela por que melhorar apenas 1% ao dia pode transformar completamente a sua vida. Com linguagem acolhedora e exemplos do cotidiano, o autor explica o que são hábitos atômicos e por que funcionam, a matemática do 1% ao dia, por que pequenas mudanças sustentam grandes resultados, como escolher o primeiro hábito a mudar, o papel da repetição na formação de hábitos e como registrar e acompanhar suas pequenas vitórias.\n\nAo longo de 12 capítulos, você vai entender o efeito cumulativo dos hábitos de saúde, a relação entre pequenas vitórias e motivação, e como aplicar essa lógica na alimentação, no exercício e no sono — culminando em uma vida transformada por pequenos passos. Com histórias reais, relatos pessoais e orientações práticas, a obra mostra que o cérebro prefere mudanças graduais e que a constância vence a intensidade.\n\nNão é sobre força de vontade sobrenatural. É sobre estratégia. Pequenas escolhas diárias, como trocar o refrigerante por um copo de água ou ler uma página antes de dormir, acumulam-se em transformações impressionantes ao longo do tempo. Um guia prático e inspirador para quem quer mudar de verdade — um hábito atômico por vez.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -304,9 +304,15 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "Hábitos atômicos",
+   "pequenas vitórias",
+   "mudança de hábitos",
+   "saúde e bem-estar",
+   "motivação e constância"
+  ],
   "criado": "2026-12-25T22:14:16.024Z",
-  "atualizado": "2026-12-25T22:14:16.024Z"
+  "atualizado": "2026-12-26T16:46:09.435Z"
  },
  {
   "slug": "o-perigo-das-bebidas-acucaradas",
