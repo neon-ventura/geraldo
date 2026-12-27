@@ -979,7 +979,7 @@
   "slug": "cafeina-energia-ou-emprestimo",
   "titulo": "CAFEÍNA: ENERGIA OU EMPRÉSTIMO?",
   "subtitulo": "A VERDADE NEUROQUÍMICA SOBRE OS ESTIMULANTES",
-  "sinopse": "",
+  "sinopse": "Quanto do seu foco de hoje você está pagando com insónia, irritação e ansiedade amanhã?\n\nA cafeína bloqueia a adenosina, engana o sinal de fadiga e cria a ilusão de produtividade infinita — até a tolerância subir e a conta chegar. Cafeína: Energia ou Empréstimo? expõe o ciclo real dos estimulantes e ensina a retomar o comando do seu relógio biológico. \n\n\n•\tDescubra o que acontece no cérebro a curto e longo prazo, inclusive em jovens e pessoas ansiosas.\n•\tIdentifique fontes ocultas de cafeína para além da chávena tradicional e calcule limites seguros.\n•\tReduza o consumo sem sofrimento e alinhe energia ao ciclo circadiano.\n Quero energia sem cobrar do meu sono — Comprar agora",
   "autor": "JOSIAS VILANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -993,9 +993,25 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "cafeína",
+   "efeitos da cafeína",
+   "vício em cafeína",
+   "adenosina",
+   "sono e cafeína",
+   "insônia por café",
+   "energia sem café",
+   "ciclo circadiano",
+   "estimulantes naturais",
+   "ansiedade e café",
+   "tolerância à cafeína",
+   "redução de cafeína",
+   "relógio biológico",
+   "cansaço crônico",
+   "produtividade e sono"
+  ],
   "criado": "2026-12-25T20:44:23.491Z",
-  "atualizado": "2026-12-25T20:44:23.491Z"
+  "atualizado": "2026-12-27T01:40:13.109Z"
  },
  {
   "slug": "biofilia-a-cura-pela-natureza",
