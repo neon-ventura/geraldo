@@ -1161,7 +1161,7 @@
   "slug": "a-ciencia-dos-cereais-integrais",
   "titulo": "A CIÊNCIA DOS CEREAIS INTEGRAIS",
   "subtitulo": "ENERGIA SUSTENTADA SEM PICOS DE GLICEMIA",
-  "sinopse": "",
+  "sinopse": "O que você chama de “pão” ou “arroz” pode estar roubando sua energia antes do meio-dia — e o refino industrial escondeu o culpado bem debaixo do seu nariz.\n\nEm A Ciência dos Cereais Integrais, Josias Villandi tira o véu de um dos maiores truques da mesa moderna: o processo que arranca casca, germe e vitalidade do grão para vender prateleiras mais bonitas, deixando você refém de picos glicêmicos, fome precoce e cansaço recorrente. Este não é um compêndio árido de laboratório; é um manual direto, vivo e lucrativo para a sua saúde — publicado pelo selo G-SCHEID Escritores.\n\nAqui, você descobre como devolver ao prato o combustível que o corpo reconhece de verdade. O livro atravessa o mapa completo dos grãos — arroz, trigo, aveia, milho e centeio — mostrando como escolher com inteligência, dominar o índice glicêmico, blindar a saúde cardiovascular e sustentar a saciedade sem viver em guerra com a balança.\n\nChega de cair em promessas vazias de embalagem. Você vai aprender a decodificar rótulos como quem lê contratos, separar modismos do glúten de reais necessidades clínicas, atravessar a adaptação digestiva sem desconforto e conservar ingredientes como um especialista — evitando desperdício no orçamento doméstico.\n\nE porque transformação real precisa caber na vida corrida, a obra entrega o que poucos livros ousam: caminhos práticos para a alimentação infantil (formando paladares fortes desde cedo) e um cardápio semanal pronto para sair do papel.\n\nSe você quer energia estável, clareza na compra e comida que trabalha a seu favor, este é o exemplar que faltava na sua estante. Peça o seu e transforme cada refeição em retorno.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -1175,9 +1175,20 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "cereais integrais",
+   "grãos refinados",
+   "índice glicémico",
+   "saciedade",
+   "fibras alimentares",
+   "saúde cardiovascular",
+   "leitura de rótulos",
+   "glúten",
+   "alimentação infantil",
+   "cardápio semanal."
+  ],
   "criado": "2026-12-25T20:37:51.427Z",
-  "atualizado": "2026-12-25T20:37:51.427Z"
+  "atualizado": "2026-12-27T02:00:24.841Z"
  },
  {
   "slug": "a-arte-do-descanso-semanal",
