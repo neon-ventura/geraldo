@@ -1093,7 +1093,7 @@
   "slug": "medicina-do-estilo-de-vida",
   "titulo": "MEDICINA DO ESTILO DE VIDA",
   "subtitulo": "O NOVO PARADIGMA DA SAÚDE DO SÉCULO XXI",
-  "sinopse": "",
+  "sinopse": "A Medicina do Estilo de Vida apresenta uma proposta de transição do modelo biomédico reativo — centrado no alívio de sintomas e na prescrição isolada — para um cuidado contínuo, preventivo e integral. A obra estrutura-se em doze capítulos que percorrem desde os fundamentos históricos e conceituais da abordagem até sua inserção nas políticas públicas.\n\nNo núcleo argumentativo estão os seis pilares comportamentais (alimentação, atividade física, sono, manejo do estresse, substâncias e vínculos), tratados como um sistema interdependente que exige adaptação cultural, socioeconômica e individual. O texto defende a reconfiguração da consulta clínica por meio da escuta ativa, da cocriação de metas realistas e do empoderamento do paciente como coautor da própria saúde.\n\nA alimentação é examinada sob a ótica dos padrões integrais (como a dieta mediterrânea) e do enfrentamento aos ultraprocessados, enquanto o movimento aparece como intervenção custo-efetiva de primeira linha. O sono e o estresse recebem destaque por sua frequente negligência na rotina assistencial, exigindo higiene do sono, respiração, mindfulness e reeducação emocional.\n\nAo tratar das resistências comportamentais, o livro enfatiza pequenas vitórias em detrimento da culpa ou da exigência de perfeição. Discute ainda as lacunas da formação acadêmica em saúde, propondo currículos vivenciais, equipes multiprofissionais e comunicação acessível.\n Em relação à farmacoterapia, sustenta o uso racional de medicamentos em sinergia com mudanças de hábitos, apontando evidências de redução de dependência em quadros crônicos. Por fim, projeta a prevenção como eixo de justiça social — integrando escolas, hortas comunitárias, educação em saúde e incentivos intersetoriais — e encerra com indicações bibliográficas comentadas.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -1107,9 +1107,22 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "medicina do estilo de vida",
+   "saúde preventiva",
+   "seis pilares comportamentais",
+   "doenças crônicas",
+   "escuta ativa",
+   "alimentação integral",
+   "atividade física",
+   "higiene do sono",
+   "manejo do estresse",
+   "uso racional de medicamentos",
+   "formação em saúde",
+   "políticas públicas"
+  ],
   "criado": "2026-12-25T20:40:04.641Z",
-  "atualizado": "2026-12-25T20:40:04.641Z"
+  "atualizado": "2026-12-27T01:50:40.736Z"
  },
  {
   "slug": "a-engenharia-da-saude-preventiva",
