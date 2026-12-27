@@ -1128,7 +1128,7 @@
   "slug": "a-engenharia-da-saude-preventiva",
   "titulo": "A ENGENHARIA DA SAÚDE PREVENTIVA",
   "subtitulo": "POR QUE PREVENIR CUSTA MENOS QUE REMEDIAR",
-  "sinopse": "",
+  "sinopse": "A cultura da saúde contemporânea costuma operar em modo de reação: aguardamos o surgimento da dor, o diagnóstico severo ou a emergência hospitalar para então agir com intervenções complexas e dispendiosas. Nesta obra lúcida e fundamentada, o autor propõe uma inversão necessária dessa lógica, apresentando uma reflexão prática e econômica sobre por que antecipar-se aos sintomas é indiscutivelmente mais eficaz — e financeiramente mais sustentável — do que remediar crises já instaladas.\n\nA partir de uma linguagem clara e acessível, o livro conduz o leitor pela arquitetura da medicina preventiva, detalhando de forma objetiva os três níveis de prevenção — primária, secundária e terciária — e demonstrando como cada um atua em momentos distintos da trajetória de saúde. Sem ceder ao alarmismo ou à hipermedicalização, a obra aborda o uso criterioso e inteligente de exames médicos, alertando para os riscos da obsessão por rastreamentos desnecessários que geram ansiedade e custos excessivos sem benefícios reais.\n\nO texto também aprofunda os pilares cotidianos que sustentam a longevidade: da nutrição preventiva e do combate pragmático ao sedentarismo à importância decisiva de consolidar hábitos saudáveis ainda na infância, criando uma base protetora que reverbera por toda a vida adulta. Além da dimensão física, o livro traz à tona a vigilância emocional como fator indispensável na manutenção do equilíbrio orgânico e na prevenção do esgotamento.\n\nCom olhar abrangente que une responsabilidade individual e impacto coletivo, o autor evidencia o valor estratégico da atenção primária como eixo central de qualquer sistema de saúde eficiente. Para além do leitor comum interessado em assumir as rédeas do próprio bem-estar, a obra oferece argumentos financeiros sólidos e irrefutáveis para gestores públicos e tomadores de decisão, comprovando que o investimento em prevenção reduz gargalos estruturais e otimiza recursos escassos. Por fim, entrega ferramentas práticas para transformar o histórico familiar — frequentemente visto como uma sentença inevitável — em um plano de ação consciente, personalizado e emancipador.\n\nMais do que um guia de cuidados, este livro é um manifesto pela lucidez na gestão da vida: cuidar antes é sempre a escolha mais inteligente, humana e econômica.",
   "autor": "JOSIAS VILLANDI",
   "colecao": "SAÚDE INTEGRAL E BEM-ESTAR",
   "preco": null,
@@ -1142,9 +1142,20 @@
   "isbn": "",
   "formato": "",
   "idioma": "pt-BR",
-  "tags": [],
+  "tags": [
+   "saúde preventiva",
+   "prevenção primária",
+   "doenças crónicas",
+   "atenção primária",
+   "exames de rotina",
+   "sedentarismo",
+   "vigilância emocional",
+   "economia da saúde",
+   "histórico familiar",
+   "longevidade."
+  ],
   "criado": "2026-12-25T20:39:08.120Z",
-  "atualizado": "2026-12-25T20:39:08.120Z"
+  "atualizado": "2026-12-27T01:54:49.577Z"
  },
  {
   "slug": "a-ciencia-dos-cereais-integrais",
